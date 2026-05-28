@@ -1,0 +1,23 @@
+# Entornos virtuales
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Archivos de base de datos
+db.sqlite3
+
+# Archivos de caché y compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración local (donde tienes tus llaves secretas)
+local_settings.py
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
